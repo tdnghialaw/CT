@@ -1,0 +1,5 @@
+{
+  "name": "Quản lý chi tiêu gia đình",
+  "description": "A simple and beautiful application to manage your family's income and expenses. Track your financial health, add or remove transactions, and export your data to Excel.",
+  "requestFramePermissions": []
+}
